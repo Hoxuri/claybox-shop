@@ -1,24 +1,25 @@
 {
   "format": 1,
   "launcher": {
-    "version": "1.1.2",
+    "version": "1.2.0",
     "file": {
-      "url": "https://github.com/Hoxuri/claybox-shop/releases/download/claybox-1.1.2/Claybox.exe",
-      "size": 315392,
-      "sha": "f9cecf0ecfef2899578a7cc94cb204d76be53b0000aa9bee3babd9c470dd98fc"
+      "url": "https://github.com/Hoxuri/claybox-shop/releases/download/claybox-1.2.0/Claybox.exe",
+      "size": 346112,
+      "sha": "ddaf0c62b2ac5e55882db7a6114d23044d594ce6e616c4b3642850c29c5846c7"
     }
   },
+  "talk": null,
   "games": [
     {
       "id": "alien-zombie-soul-hunter",
       "title": "Alien Zombie Soul Hunter",
       "tagline": "The worst video game ever created. On purpose.",
       "about": "",
-      "version": "1.0",
-      "date": "2026-12-26T02:21:27.7092803-05:00",
+      "version": "1.1",
+      "date": "2026-12-26T03:59:41.9661071-05:00",
       "added": "2026-12-26T02:21:27.7092803-05:00",
       "exe": "Alien Zombie Soul Hunter.exe",
-      "installed": 114633344,
+      "installed": 114637944,
       "cover": "games/alien-zombie-soul-hunter/pictures/cover-70fc564c47.png",
       "banner": "games/alien-zombie-soul-hunter/pictures/banner-bbad5185cb.png",
       "icon": "games/alien-zombie-soul-hunter/pictures/icon-10c2f39782.png",
@@ -32,12 +33,17 @@
       ],
       "parts": [
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/alien-zombie-soul-hunter-1.0/alien-zombie-soul-hunter-1.0.zip.001",
-          "size": 43287450,
-          "sha": "fb8055c1bad7c9fd0acc580bfeab532e569b1c5147c6ede909177062bce8b89b"
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/alien-zombie-soul-hunter-1.1/alien-zombie-soul-hunter-1.1.zip.001",
+          "size": 43291799,
+          "sha": "7556aaad9f8e14938b5b7ce282713d993843f0fa929742ee512a75378c06b42b"
         }
       ],
       "notes": [
+        {
+          "version": "1.1",
+          "date": "2026-12-26T03:59:41.9661071-05:00",
+          "text": "-Menu is so dankerschnoodle now lol!!!!!!!!!"
+        },
         {
           "version": "1.0",
           "date": "2026-12-26T02:21:27.7092803-05:00",
