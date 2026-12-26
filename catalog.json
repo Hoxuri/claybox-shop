@@ -1,11 +1,11 @@
 {
   "format": 1,
   "launcher": {
-    "version": "1.1.1",
+    "version": "1.1.2",
     "file": {
-      "url": "https://github.com/Hoxuri/claybox-shop/releases/download/claybox-1.1.1/Claybox.exe",
-      "size": 311296,
-      "sha": "a681e8552191904a707a4e4c720162635efacf90ad24b5eaf5e480c9984d2c65"
+      "url": "https://github.com/Hoxuri/claybox-shop/releases/download/claybox-1.1.2/Claybox.exe",
+      "size": 315392,
+      "sha": "f9cecf0ecfef2899578a7cc94cb204d76be53b0000aa9bee3babd9c470dd98fc"
     }
   },
   "games": [
@@ -41,6 +41,42 @@
         {
           "version": "1.0",
           "date": "2026-12-26T02:21:27.7092803-05:00",
+          "text": "First version."
+        }
+      ]
+    },
+    {
+      "id": "swords-and-staves",
+      "title": "Swords and Staves",
+      "tagline": "Fight 15 bosses, with a longsword or a head full of spells.",
+      "about": "Beat a boss to unlock the next one, from one star to five. Every boss has Practice, Normal, and Nightmare once you\u0027ve won.\n\nPlay the Slayer with a longsword or the Invoker with spells. Earn shards for the shop and the armory.\n\nMake a party and fight every boss together over the internet, or duel in the PvP Pen.",
+      "version": "1.0",
+      "date": "2026-12-26T02:21:41.3524995-05:00",
+      "added": "2026-12-26T02:21:41.3524995-05:00",
+      "exe": "SwordsAndStaves.exe",
+      "installed": 464204783,
+      "cover": "games/swords-and-staves/pictures/cover-953a0a808b.png",
+      "banner": "games/swords-and-staves/pictures/banner-089da5a88b.png",
+      "icon": "games/swords-and-staves/pictures/icon-da8a203111.png",
+      "shots": [
+        "games/swords-and-staves/pictures/shot-089da5a88b.png",
+        "games/swords-and-staves/pictures/shot-3a70593500.png",
+        "games/swords-and-staves/pictures/shot-ff068037c7.png",
+        "games/swords-and-staves/pictures/shot-94055fdf07.png",
+        "games/swords-and-staves/pictures/shot-ee2d9bf958.png",
+        "games/swords-and-staves/pictures/shot-0416e4618d.png"
+      ],
+      "parts": [
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/swords-and-staves-1.0/swords-and-staves-1.0.zip.001",
+          "size": 339604855,
+          "sha": "a8b0f25fa15ed809e4f60fef073f486592ef32fda4b547dc2d4c949fcac85a6d"
+        }
+      ],
+      "notes": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26T02:21:41.3524995-05:00",
           "text": "First version."
         }
       ]
