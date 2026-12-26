@@ -1,11 +1,11 @@
 {
   "format": 1,
   "launcher": {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "file": {
-      "url": "https://github.com/Hoxuri/claybox-shop/releases/download/claybox-1.1.0/Claybox.exe",
-      "size": 308736,
-      "sha": "ddd1855090fc76f44a654cb22295c6112d5578e28938eab64cf06dd19ab70669"
+      "url": "https://github.com/Hoxuri/claybox-shop/releases/download/claybox-1.1.1/Claybox.exe",
+      "size": 311296,
+      "sha": "a681e8552191904a707a4e4c720162635efacf90ad24b5eaf5e480c9984d2c65"
     }
   },
   "games": [
@@ -41,6 +41,40 @@
         {
           "version": "1.0",
           "date": "2026-12-26T02:21:27.7092803-05:00",
+          "text": "First version."
+        }
+      ]
+    },
+    {
+      "id": "the-forbidden-chicken",
+      "title": "THE FORBIDDEN CHICKEN",
+      "tagline": "I REGRET MY FINANCIAL DECISIONS",
+      "about": "",
+      "version": "1.0",
+      "date": "2026-12-26T03:15:24.4099739-05:00",
+      "added": "2026-12-26T03:15:24.4099739-05:00",
+      "exe": "ForbiddenChicken.exe",
+      "installed": 96993432,
+      "cover": "games/the-forbidden-chicken/pictures/cover-2e00c8a681.png",
+      "banner": "games/the-forbidden-chicken/pictures/banner-63519f6dc4.png",
+      "icon": "games/the-forbidden-chicken/pictures/icon-1394840882.png",
+      "shots": [
+        "games/the-forbidden-chicken/pictures/shot-dd746910ba.png",
+        "games/the-forbidden-chicken/pictures/shot-63519f6dc4.png",
+        "games/the-forbidden-chicken/pictures/shot-20e7ecc95f.png",
+        "games/the-forbidden-chicken/pictures/shot-467e5778ac.jpg"
+      ],
+      "parts": [
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/the-forbidden-chicken-1.0/the-forbidden-chicken-1.0.zip.001",
+          "size": 34207074,
+          "sha": "893024d430577058792d5aa9d1dee258d6ac5d30562ef4c6ebe8df227e85badc"
+        }
+      ],
+      "notes": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26T03:15:24.4099739-05:00",
           "text": "First version."
         }
       ]
