@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "launcher": {
+    "version": "1.1.0",
+    "file": {
+      "url": "https://github.com/Hoxuri/claybox-shop/releases/download/claybox-1.1.0/Claybox.exe",
+      "size": 308736,
+      "sha": "ddd1855090fc76f44a654cb22295c6112d5578e28938eab64cf06dd19ab70669"
+    }
+  },
+  "games": [
+    {
+      "id": "alien-zombie-soul-hunter",
+      "title": "Alien Zombie Soul Hunter",
+      "tagline": "The worst video game ever created. On purpose.",
+      "about": "",
+      "version": "1.0",
+      "date": "2026-12-26T02:21:27.7092803-05:00",
+      "added": "2026-12-26T02:21:27.7092803-05:00",
+      "exe": "Alien Zombie Soul Hunter.exe",
+      "installed": 114633344,
+      "cover": "games/alien-zombie-soul-hunter/pictures/cover-70fc564c47.png",
+      "banner": "games/alien-zombie-soul-hunter/pictures/banner-bbad5185cb.png",
+      "icon": "games/alien-zombie-soul-hunter/pictures/icon-10c2f39782.png",
+      "shots": [
+        "games/alien-zombie-soul-hunter/pictures/shot-4b32f732a9.png",
+        "games/alien-zombie-soul-hunter/pictures/shot-c31348ce25.png",
+        "games/alien-zombie-soul-hunter/pictures/shot-5751c89c9f.png",
+        "games/alien-zombie-soul-hunter/pictures/shot-e3d343759a.png",
+        "games/alien-zombie-soul-hunter/pictures/shot-759dc37f3a.png",
+        "games/alien-zombie-soul-hunter/pictures/shot-56f2db00de.png"
+      ],
+      "parts": [
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/alien-zombie-soul-hunter-1.0/alien-zombie-soul-hunter-1.0.zip.001",
+          "size": 43287450,
+          "sha": "fb8055c1bad7c9fd0acc580bfeab532e569b1c5147c6ede909177062bce8b89b"
+        }
+      ],
+      "notes": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26T02:21:27.7092803-05:00",
+          "text": "First version."
+        }
+      ]
+    }
+  ]
+}
