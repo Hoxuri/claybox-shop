@@ -598,7 +598,17 @@
         "games/klayshi/pictures/shot-3aaebb153b.jpg",
         "games/klayshi/pictures/shot-cda7aa932d.jpg"
       ],
-      "videos": [],
+      "videos": [
+        {
+          "file": {
+            "url": "https://github.com/Hoxuri/claybox-shop/releases/download/videos/klayshi-cdcd151a7df4.mp4",
+            "size": 33683277,
+            "sha": "cdcd151a7df4e8c9668568265efdd2cb21ad16638df7308ba4167fb2c754861f"
+          },
+          "poster": "games/klayshi/pictures/still-0586a8f996.jpg",
+          "seconds": 87.5
+        }
+      ],
       "achievements": [],
       "parts": [
         {
