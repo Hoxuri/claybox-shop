@@ -275,11 +275,11 @@
       "title": "Twelve Frames",
       "tagline": "",
       "about": "",
-      "version": "1.1",
-      "date": "2026-12-26T18:59:16.1971180-05:00",
+      "version": "1.2",
+      "date": "2026-12-26T23:39:15.5754148-05:00",
       "added": "2026-12-26T02:23:46.0979281-05:00",
       "exe": "Twelve Frames.exe",
-      "installed": 2391796896,
+      "installed": 2404329612,
       "cover": "games/twelve-frames/pictures/cover-b512dadaf8.png",
       "banner": "games/twelve-frames/pictures/banner-be52c08a92.jpg",
       "icon": "games/twelve-frames/pictures/icon-d45f44999d.png",
@@ -305,17 +305,22 @@
       "achievements": [],
       "parts": [
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/twelve-frames-1.1/twelve-frames-1.1.zip.001",
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/twelve-frames-1.2/twelve-frames-1.2.zip.001",
           "size": 1992294400,
-          "sha": "4d486a71479eaf7e55096030424f515e4611ffa9f9acf08abece482c2d5f316e"
+          "sha": "19d9f6351e661f6850ffde926bfafbc2caadde0d0884e46c525682c16088453d"
         },
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/twelve-frames-1.1/twelve-frames-1.1.zip.002",
-          "size": 243592243,
-          "sha": "210cfd177395beb4ee1d6c8e3bd4ae7aede9be918f72f04807bda1d26a51210d"
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/twelve-frames-1.2/twelve-frames-1.2.zip.002",
+          "size": 252963846,
+          "sha": "920e85fb83489e86b83e146bdf97d422d95bdd00814297dbfc13b6ccf4749c19"
         }
       ],
       "notes": [
+        {
+          "version": "1.2",
+          "date": "2026-12-26T23:39:15.5754148-05:00",
+          "text": "-Added Spec Ops"
+        },
         {
           "version": "1.1",
           "date": "2026-12-26T18:59:16.1971180-05:00",
