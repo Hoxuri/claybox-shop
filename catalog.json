@@ -574,6 +574,46 @@
           "text": "First version."
         }
       ]
+    },
+    {
+      "id": "klayshi",
+      "title": "Klayshi",
+      "tagline": "A huge clay world that does not care about you. Go and make something of yourself anyway.",
+      "about": "No chosen hero and no main quest. You start with almost nothing on a continent of 870 square kilometres, and what you become is up to you: trader, thief, mercenary, farmer or warlord.\n\nThere are 62 settlements and about 3,000 people with their own lives. Towns go to war, change hands and remember what you did.\n\nPick one of six clay peoples, gather a squad, build your own town, craft, research and explore. You can lose an arm, get captured and still come back.\n\n12 handcrafted dungeons hide levers, keys, secret walls, traps and bosses.\n\nSingle player.",
+      "version": "1.0",
+      "date": "2026-12-27T03:07:53.6764068-05:00",
+      "added": "2026-12-27T03:07:53.6764068-05:00",
+      "exe": "Klayshi.exe",
+      "installed": 413053464,
+      "cover": "games/klayshi/pictures/cover-bd29e4693a.png",
+      "banner": "games/klayshi/pictures/banner-9ff5d8c0df.png",
+      "icon": "games/klayshi/pictures/icon-0981e92bc5.png",
+      "shots": [
+        "games/klayshi/pictures/shot-bc1b4ad638.jpg",
+        "games/klayshi/pictures/shot-e91ce3cca2.jpg",
+        "games/klayshi/pictures/shot-9e2f17b8a4.jpg",
+        "games/klayshi/pictures/shot-4b1abf8076.jpg",
+        "games/klayshi/pictures/shot-aeef81cde9.jpg",
+        "games/klayshi/pictures/shot-98e7908d95.jpg",
+        "games/klayshi/pictures/shot-3aaebb153b.jpg",
+        "games/klayshi/pictures/shot-cda7aa932d.jpg"
+      ],
+      "videos": [],
+      "achievements": [],
+      "parts": [
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/klayshi-1.0/klayshi-1.0.zip.001",
+          "size": 318290144,
+          "sha": "8bb4a3d7284cb6f76a496a7dd120362ea8e2632cf81be9c765beb5b24a591b40"
+        }
+      ],
+      "notes": [
+        {
+          "version": "1.0",
+          "date": "2026-12-27T03:07:53.6764068-05:00",
+          "text": "First version."
+        }
+      ]
     }
   ]
 }
