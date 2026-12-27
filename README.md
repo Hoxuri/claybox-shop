@@ -12,3 +12,4 @@ Games by Hoxuri.
 - **Klayshi**: A huge clay world that does not care about you. Go and make something of yourself anyway.
 - **Kilnbreakers**: 12 clay fighters. 16 stages. One spot on the top shelf.
 - **Slophouse Games Collection**: SLOP! SLOP! SLOP! SLOP! SLOP! 100 SLOP!
+- **Legend of Geon**: I AM TEMPLAR, I AM TEMPLAR, I AM TEMPLAR, FOLLOW ME
