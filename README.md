@@ -8,3 +8,4 @@ Games by Hoxuri.
 - **Mr. Tennis**
 - **Twelve Frames**
 - **THE FORBIDDEN CHICKEN**: I REGRET MY FINANCIAL DECISIONS
+- **Clay Catastrophe**: 12 idiots. 112 levels. 0 survivors.
