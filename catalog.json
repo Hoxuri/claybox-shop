@@ -664,6 +664,37 @@
           "text": "First version."
         }
       ]
+    },
+    {
+      "id": "slophouse-games-collection",
+      "title": "Slophouse Games Collection",
+      "tagline": "SLOP! SLOP! SLOP! SLOP! SLOP! 100 SLOP!",
+      "about": "",
+      "version": "1.0",
+      "date": "2026-12-27T13:09:03.3658959-05:00",
+      "added": "2026-12-27T13:09:03.3658959-05:00",
+      "exe": "SlophouseGamesCollection.exe",
+      "installed": 110701168,
+      "cover": null,
+      "banner": null,
+      "icon": "games/slophouse-games-collection/pictures/icon-442132d9ec.png",
+      "shots": [],
+      "videos": [],
+      "achievements": [],
+      "parts": [
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/slophouse-games-collection-1.0/slophouse-games-collection-1.0.zip.001",
+          "size": 46680290,
+          "sha": "18a66e7ccf41c22749ad96c9c90c97f574ff12385fb71f95b69659ea4d122d46"
+        }
+      ],
+      "notes": [
+        {
+          "version": "1.0",
+          "date": "2026-12-27T13:09:03.3658959-05:00",
+          "text": "First version."
+        }
+      ]
     }
   ]
 }
