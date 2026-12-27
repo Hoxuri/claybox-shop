@@ -9,3 +9,4 @@ Games by Hoxuri.
 - **Twelve Frames**
 - **THE FORBIDDEN CHICKEN**: I REGRET MY FINANCIAL DECISIONS
 - **Clay Catastrophe**: 12 idiots. 112 levels. 0 survivors.
+- **Klayshi**: A huge clay world that does not care about you. Go and make something of yourself anyway.
