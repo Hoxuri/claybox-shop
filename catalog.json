@@ -695,6 +695,37 @@
           "text": "First version."
         }
       ]
+    },
+    {
+      "id": "legend-of-geon",
+      "title": "Legend of Geon",
+      "tagline": "I AM TEMPLAR, I AM TEMPLAR, I AM TEMPLAR, FOLLOW ME",
+      "about": "",
+      "version": "1.0",
+      "date": "2026-12-27T17:22:44.5585183-05:00",
+      "added": "2026-12-27T17:22:44.5585183-05:00",
+      "exe": "Legend of Geon.exe",
+      "installed": 105424912,
+      "cover": null,
+      "banner": null,
+      "icon": "games/legend-of-geon/pictures/icon-bc8c57c525.png",
+      "shots": [],
+      "videos": [],
+      "achievements": [],
+      "parts": [
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/legend-of-geon-1.0/legend-of-geon-1.0.zip.001",
+          "size": 40724938,
+          "sha": "448aed16f04a4ae7a99722686044ebf4980558f0e18b9f82c01012d2dcbb00a3"
+        }
+      ],
+      "notes": [
+        {
+          "version": "1.0",
+          "date": "2026-12-27T17:22:44.5585183-05:00",
+          "text": "First version."
+        }
+      ]
     }
   ]
 }
