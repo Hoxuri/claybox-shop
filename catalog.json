@@ -265,11 +265,11 @@
       "title": "Twelve Frames",
       "tagline": "",
       "about": "",
-      "version": "1.0",
-      "date": "2026-12-26T02:23:46.0979281-05:00",
+      "version": "1.1",
+      "date": "2026-12-26T18:59:16.1971180-05:00",
       "added": "2026-12-26T02:23:46.0979281-05:00",
       "exe": "Twelve Frames.exe",
-      "installed": 2391638960,
+      "installed": 2391796896,
       "cover": "games/twelve-frames/pictures/cover-b512dadaf8.png",
       "banner": "games/twelve-frames/pictures/banner-be52c08a92.jpg",
       "icon": "games/twelve-frames/pictures/icon-d45f44999d.png",
@@ -295,17 +295,22 @@
       "achievements": [],
       "parts": [
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/twelve-frames-1.0/twelve-frames-1.0.zip.001",
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/twelve-frames-1.1/twelve-frames-1.1.zip.001",
           "size": 1992294400,
-          "sha": "f0b4706c090d4b38ae8cedf4720d510c8c0cb18f0975f221f995103269023a0e"
+          "sha": "4d486a71479eaf7e55096030424f515e4611ffa9f9acf08abece482c2d5f316e"
         },
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/twelve-frames-1.0/twelve-frames-1.0.zip.002",
-          "size": 243438998,
-          "sha": "0ec21e7be213fafa9d3e870ea0b93eec89844eca67fa9ac8392714be3ef5c006"
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/twelve-frames-1.1/twelve-frames-1.1.zip.002",
+          "size": 243592243,
+          "sha": "210cfd177395beb4ee1d6c8e3bd4ae7aede9be918f72f04807bda1d26a51210d"
         }
       ],
       "notes": [
+        {
+          "version": "1.1",
+          "date": "2026-12-26T18:59:16.1971180-05:00",
+          "text": "-Added Multiplayer to every mode"
+        },
         {
           "version": "1.0",
           "date": "2026-12-26T02:23:46.0979281-05:00",
