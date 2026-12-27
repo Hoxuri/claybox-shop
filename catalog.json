@@ -219,11 +219,11 @@
       "title": "Mr. Tennis",
       "tagline": "",
       "about": "",
-      "version": "1.1",
-      "date": "2026-12-26T19:59:34.2463019-05:00",
+      "version": "1.2",
+      "date": "2026-12-26T22:01:34.4716470-05:00",
       "added": "2026-12-26T02:22:09.2066733-05:00",
       "exe": "MrTennis.exe",
-      "installed": 1063766408,
+      "installed": 1063784112,
       "cover": "games/mr-tennis/pictures/cover-3ea1594969.png",
       "banner": "games/mr-tennis/pictures/banner-3ea1594969.png",
       "icon": "games/mr-tennis/pictures/icon-93ee643e7b.png",
@@ -247,12 +247,17 @@
       "achievements": [],
       "parts": [
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/mr-tennis-1.1/mr-tennis-1.1.zip.001",
-          "size": 705759764,
-          "sha": "9b8f1fa1b08ac10d8405a506e052cc1b409b7a55fd331b1f043554801309d842"
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/mr-tennis-1.2/mr-tennis-1.2.zip.001",
+          "size": 705777044,
+          "sha": "64aa28af2b361bd66accbd48710cf4cc67b819de3f0c3eed00b6e1f1cdd38a29"
         }
       ],
       "notes": [
+        {
+          "version": "1.2",
+          "date": "2026-12-26T22:01:34.4716470-05:00",
+          "text": "-Fixed Multiplayer"
+        },
         {
           "version": "1.1",
           "date": "2026-12-26T19:59:34.2463019-05:00",
