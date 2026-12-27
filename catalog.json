@@ -624,6 +624,46 @@
           "text": "First version."
         }
       ]
+    },
+    {
+      "id": "kilnbreakers",
+      "title": "Kilnbreakers",
+      "tagline": "12 clay fighters. 16 stages. One spot on the top shelf.",
+      "about": "Knock everybody off the stage before they knock you off. A fast platform fighter where every fighter is a clay puppet.\n\nPick from 12 fighters: a wind-up rabbit, a village oven, a porcelain stag, a mouse with her own puppet and more. Everybody has their own moves, voice, music and ending.\n\nFight on 16 stages with up to 4 players on one PC, or against the computer. There\u0027s an arcade story with a giant boss, tournaments, a training room, replays and a stage builder.\n\nWorks with a keyboard or controllers.",
+      "version": "1.0",
+      "date": "2026-12-27T11:13:26.6282828-05:00",
+      "added": "2026-12-27T11:13:26.6282828-05:00",
+      "exe": "Kilnbreakers.exe",
+      "installed": 289050168,
+      "cover": "games/kilnbreakers/pictures/cover-27e50fdeb3.png",
+      "banner": "games/kilnbreakers/pictures/banner-f06d05f4d2.png",
+      "icon": "games/kilnbreakers/pictures/icon-79c8dc29b7.png",
+      "shots": [
+        "games/kilnbreakers/pictures/shot-a31cf4e09d.png",
+        "games/kilnbreakers/pictures/shot-cd289b6907.png",
+        "games/kilnbreakers/pictures/shot-11cff4035c.png",
+        "games/kilnbreakers/pictures/shot-dc91067301.png",
+        "games/kilnbreakers/pictures/shot-ea0c178267.png",
+        "games/kilnbreakers/pictures/shot-f9982035aa.png",
+        "games/kilnbreakers/pictures/shot-5691179706.png",
+        "games/kilnbreakers/pictures/shot-939327da26.png"
+      ],
+      "videos": [],
+      "achievements": [],
+      "parts": [
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/kilnbreakers-1.0/kilnbreakers-1.0.zip.001",
+          "size": 210684676,
+          "sha": "2b53827c534c44121af73744602639741360f44fbbfcb49f733be0630edba1af"
+        }
+      ],
+      "notes": [
+        {
+          "version": "1.0",
+          "date": "2026-12-27T11:13:26.6282828-05:00",
+          "text": "First version."
+        }
+      ]
     }
   ]
 }
