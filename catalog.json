@@ -514,6 +514,56 @@
           "text": "First version."
         }
       ]
+    },
+    {
+      "id": "clay-catastrophe",
+      "title": "Clay Catastrophe",
+      "tagline": "12 idiots. 112 levels. 0 survivors.",
+      "about": "Pick a rider, get on something that should not have wheels, and try to reach the end with most of your body.\n\nThere are 112 levels full of arrow guns, harpoons, cleavers, wrecking balls, trains and one very large duck. Arms come off. Legs come off. You can keep going without them. You can also throw your passenger overboard.\n\nPlay with friends using a code: race or team up on every level, or fight it out in 8 arenas. There\u0027s a level editor too.\n\nVery bloody, but all of it is clay.",
+      "version": "1.0",
+      "date": "2026-12-26T20:33:51.7942232-05:00",
+      "added": "2026-12-26T20:33:51.7942232-05:00",
+      "exe": "ClayCatastrophe.exe",
+      "installed": 251583376,
+      "cover": "games/clay-catastrophe/pictures/cover-4e7788a9f3.png",
+      "banner": "games/clay-catastrophe/pictures/banner-9f44b268e9.png",
+      "icon": "games/clay-catastrophe/pictures/icon-0e5c33fd33.png",
+      "shots": [
+        "games/clay-catastrophe/pictures/shot-da0bc23ab4.jpg",
+        "games/clay-catastrophe/pictures/shot-e545e8796e.jpg",
+        "games/clay-catastrophe/pictures/shot-75a790fda9.jpg",
+        "games/clay-catastrophe/pictures/shot-f3649bb0b1.jpg",
+        "games/clay-catastrophe/pictures/shot-9034a3af60.jpg",
+        "games/clay-catastrophe/pictures/shot-cd16a5e101.jpg",
+        "games/clay-catastrophe/pictures/shot-c66f18103c.jpg",
+        "games/clay-catastrophe/pictures/shot-e13512b205.jpg"
+      ],
+      "videos": [
+        {
+          "file": {
+            "url": "https://github.com/Hoxuri/claybox-shop/releases/download/videos/clay-catastrophe-373b3656f8a9.mp4",
+            "size": 44126251,
+            "sha": "373b3656f8a9e5522f3eabd06e7a16889c216ae3c992a2725f9de02dcf90696b"
+          },
+          "poster": "games/clay-catastrophe/pictures/still-da0bc23ab4.jpg",
+          "seconds": 89.32
+        }
+      ],
+      "achievements": [],
+      "parts": [
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/clay-catastrophe-1.0/clay-catastrophe-1.0.zip.001",
+          "size": 172966243,
+          "sha": "aaf12254a0e50dd2b22342474f8196a19ca0fa51c9a0559e6329f05b9f0be415"
+        }
+      ],
+      "notes": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26T20:33:51.7942232-05:00",
+          "text": "First version."
+        }
+      ]
     }
   ]
 }
