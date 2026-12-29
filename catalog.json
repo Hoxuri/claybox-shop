@@ -5204,42 +5204,6 @@
           "text": "First version."
         }
       ]
-    },
-    {
-      "id": "mr-tennis-unreal-test",
-      "title": "Mr Tennis unreal test",
-      "tagline": "",
-      "about": "",
-      "version": "1.0",
-      "date": "2026-12-28T17:55:07.9385887-05:00",
-      "added": "2026-12-28T17:55:07.9385887-05:00",
-      "exe": "MrTennis.exe",
-      "installed": 2222982493,
-      "cover": null,
-      "banner": null,
-      "icon": "games/mr-tennis-unreal-test/pictures/icon-6ced495444.png",
-      "multi": "",
-      "pad": null,
-      "dev": null,
-      "pub": null,
-      "tags": null,
-      "shots": [],
-      "videos": [],
-      "achievements": [],
-      "parts": [
-        {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/mr-tennis-unreal-test-1.0/mr-tennis-unreal-test-1.0.zip.001",
-          "size": 1597346619,
-          "sha": "51444237927be64f62dceff19e8f4b853952ca3351236798d730ae887d5c6593"
-        }
-      ],
-      "notes": [
-        {
-          "version": "1.0",
-          "date": "2026-12-28T17:55:07.9385887-05:00",
-          "text": "First version."
-        }
-      ]
     }
   ]
 }
