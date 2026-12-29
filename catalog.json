@@ -341,11 +341,11 @@
       "title": "Mr. Tennis",
       "tagline": "",
       "about": "",
-      "version": "1.4",
-      "date": "2026-12-28T05:19:59.1738511-05:00",
+      "version": "1.5",
+      "date": "2026-12-29T01:41:34.8401070-05:00",
       "added": "2026-12-26T02:22:09.2066733-05:00",
       "exe": "MrTennis.exe",
-      "installed": 1069268256,
+      "installed": 1068294176,
       "cover": "games/mr-tennis/pictures/cover-3ea1594969.png",
       "banner": "games/mr-tennis/pictures/banner-3ea1594969.png",
       "icon": "games/mr-tennis/pictures/icon-93ee643e7b.png",
@@ -1423,12 +1423,17 @@
       ],
       "parts": [
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/mr-tennis-1.4/mr-tennis-1.4.zip.001",
-          "size": 711197168,
-          "sha": "542a8b70108b8e8a1f9d3ea2aafcc3815481d22cf0e8d83aff09f3067bf20c7f"
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/mr-tennis-1.5/mr-tennis-1.5.zip.001",
+          "size": 710240627,
+          "sha": "6bdfd84d2ef9b28441bd4222b3d734c7880efb8dc3e658d480e618b44f447679"
         }
       ],
       "notes": [
+        {
+          "version": "1.5",
+          "date": "2026-12-29T01:41:34.8401070-05:00",
+          "text": "-Fixed the sound going muffled or silent when switching between Mr. Tennis and Ivan\n-Dad\u0027s snoring is consistent now, also out in the house and in multiplayer (if it stops, he\u0027s waking up!)\n-Ivan no longer gets Mr. Tennis\u0027s ringing ears after the shotgun\n-You can hear your footsteps when jumping up stairs"
+        },
         {
           "version": "1.4",
           "date": "2026-12-28T05:19:59.1738511-05:00",
