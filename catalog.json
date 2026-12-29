@@ -342,11 +342,11 @@
       "title": "Mr. Tennis",
       "tagline": "",
       "about": "",
-      "version": "1.6",
-      "date": "2026-12-29T02:45:15.2984316-05:00",
+      "version": "1.7",
+      "date": "2026-12-29T03:16:05.5246664-05:00",
       "added": "2026-12-26T02:22:09.2066733-05:00",
       "exe": "MrTennis.exe",
-      "installed": 841907720,
+      "installed": 841734056,
       "cover": "games/mr-tennis/pictures/cover-3ea1594969.png",
       "banner": "games/mr-tennis/pictures/banner-3ea1594969.png",
       "icon": "games/mr-tennis/pictures/icon-93ee643e7b.png",
@@ -1425,12 +1425,17 @@
       "wares": null,
       "parts": [
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/mr-tennis-1.6/mr-tennis-1.6.zip.001",
-          "size": 591356663,
-          "sha": "2bc7c19eca68dff8989c1e6d737598414f6e0b011300d4a4b86d546507d70b58"
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/mr-tennis-1.7/mr-tennis-1.7.zip.001",
+          "size": 591168633,
+          "sha": "e30f2f6973b4c37d81c5e211ca0f0ffb96b2a927d3cc8d8ae3afaf35da554537"
         }
       ],
       "notes": [
+        {
+          "version": "1.7",
+          "date": "2026-12-29T03:16:05.5246664-05:00",
+          "text": "-BACKBEND\u0027s hair moves for real now: it hangs, swings, drags on the floor and falls over his face\n-BACKBEND has a jumpscare when he catches you"
+        },
         {
           "version": "1.6",
           "date": "2026-12-29T02:45:15.2984316-05:00",
