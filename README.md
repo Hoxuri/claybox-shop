@@ -11,6 +11,5 @@ Games by Hoxuri.
 - **Clay Catastrophe**: 12 idiots. 112 levels. 0 survivors.
 - **Klayshi**: A huge clay world that does not care about you. Go and make something of yourself anyway.
 - **Slophouse Games Collection**: SLOP! SLOP! SLOP! SLOP! SLOP! 100 SLOP!
-- **Legend of Geon**: I AM TEMPLAR, I AM TEMPLAR, I AM TEMPLAR, FOLLOW ME
 - **CL Studio**: A full music studio made of clay. Tap out a beat, write a tune, mix it by hand and export a finished song.
 - **Mr Tennis unreal test**
