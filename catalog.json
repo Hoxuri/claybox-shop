@@ -1485,11 +1485,11 @@
       "title": "Twelve Frames",
       "tagline": "",
       "about": "",
-      "version": "1.8",
-      "date": "2026-12-29T19:54:18.5994739-05:00",
+      "version": "1.9",
+      "date": "2026-12-30T01:54:12.6524742-05:00",
       "added": "2026-12-26T02:23:46.0979281-05:00",
       "exe": "Twelve Frames.exe",
-      "installed": 2865748816,
+      "installed": 2867224656,
       "cover": "games/twelve-frames/pictures/cover-b512dadaf8.png",
       "banner": "games/twelve-frames/pictures/banner-be52c08a92.jpg",
       "icon": "games/twelve-frames/pictures/icon-d45f44999d.png",
@@ -9030,17 +9030,22 @@
       },
       "parts": [
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/twelve-frames-1.8/twelve-frames-1.8.zip.001",
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/twelve-frames-1.9/twelve-frames-1.9.zip.001",
           "size": 1992294400,
-          "sha": "179d680da45ba664af974bc01f161270fc15c9ad3a30d138773ae18c666f03f1"
+          "sha": "a3d22c684c881a0c541abe23ce350875d8127d66b6fb0843f271ba0c91099d2a"
         },
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/twelve-frames-1.8/twelve-frames-1.8.zip.002",
-          "size": 705112024,
-          "sha": "30ccf36f9e4798c6ed86ee10ba899c183b6e42505589cc028daf05f83e3d07d2"
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/twelve-frames-1.9/twelve-frames-1.9.zip.002",
+          "size": 705762086,
+          "sha": "d5c0eed3b452c95afae6afe27bb0d0178a81e5e83795cf973adf0b57c9a5bef4"
         }
       ],
       "notes": [
+        {
+          "version": "1.9",
+          "date": "2026-12-30T01:54:12.6524742-05:00",
+          "text": "NEW\r\n- Team Deathmatch: two teams of two to five, first side to 50, 75 or 100 kills. Play with friends or against them, bots fill the rest.\r\n- Skin swapping: in Play together, press Swap skins. Both put things on the table, both agree, done. Floats and kill counters go along.\r\n- Weather matters: rain softens the dead, so they take more damage and walk slower. Fog hides you from them, and them from you. Snow keeps footprints, and they can follow yours.\r\n- It can now snow in New York.\r\n- A way out of New York: find four parts, fix the helicopter and hold the roof for two minutes until it takes off.\r\n- New outfit for getting out: Last Flight Out.\r\nFIXED\r\n- A boss could stop all other zombies from coming in New York.\r\n- Zombies thrown hard indoors could end up on top of the ceiling.\r\n- Wide costumes could block your view for a moment after a slide.\r\nEverybody needs this version to play together online."
+        },
         {
           "version": "1.8",
           "date": "2026-12-29T19:54:18.5994739-05:00",
