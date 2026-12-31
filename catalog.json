@@ -1,11 +1,11 @@
 {
   "format": 1,
   "launcher": {
-    "version": "1.35.0",
+    "version": "1.36.0",
     "file": {
-      "url": "https://github.com/Hoxuri/claybox-shop/releases/download/claybox-1.35.0/Claybox.exe",
-      "size": 1872384,
-      "sha": "32a7fc9fe7fc07046af3cd5b3d97df74cc893399bb48f81b9b5208d4abddfab1",
+      "url": "https://github.com/Hoxuri/claybox-shop/releases/download/claybox-1.36.0/Claybox.exe",
+      "size": 1876480,
+      "sha": "679d9941b74a1240cffc76d322b9a5e814a9cf107157f132962234b3b478e635",
       "key": null
     }
   },
