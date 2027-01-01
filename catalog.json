@@ -12201,6 +12201,186 @@
       ]
     },
     {
+      "id": "red-dough-redemption",
+      "title": "Red Dough Redemption",
+      "tagline": "Start with nothing. Build the Wild West out of clay. Then survive the night.",
+      "about": "A hand-molded claymation survival Western. You start with nothing but your hands in an empty country, and build the Wild West yourself.\n\nEverything is clay, down to the thumbprints: the grass, the sky, the horses, and you. The puppets move at 12 frames a second like a stop-motion film, while the game itself runs smoothly.\n\nBUILD THE WEST\n- Pick up sticks and stones, make your first knife and axe, then chop, mine, farm, hunt and fish\n- Build cabins, chests, tents and more anywhere you find the room\n- Raise ten towns, one building at a time. Only then do people move in, with their own names, stories, likes and hates\n- Hire people to cut wood, mine, scout and defend\n\nEXPLORE\n- Every new game makes a completely new world: new hills, rivers, towns and caves\n- The map starts hidden. Ride out and uncover it, or send a scout\n- Find 430 places with an inside, from common shacks to very rare ones. Some hide a chest, a hermit or outlaws\n- Break wild horses, throw a lasso, clear gang camps, go deep into caves, and catch 100 kinds of fish\n\nSURVIVE THE NIGHT\n- When the sun goes down, the dead walk into the towns\n- Whoever they kill gets up again as one of them\n- Go for the head, or get close and finish it by hand\n- Four horses of the apocalypse are out there somewhere\n\nRIDE TOGETHER\n- Up to 4 players, joined through Claybox\n- Make your own cowboy or cowgirl\n- Share the world, the towns, the map and your workers. Your bag and your horse stay your own\n- A friend who goes down can be helped back up\n\nCONTROLS\nKeyboard and mouse, or a controller with strong aim assist. First or third person.\n\nThis game is still growing. It contains clay blood and gore, which can be turned off in the options.",
+      "version": "1.2",
+      "date": "2027-01-01T00:39:48.2572326-05:00",
+      "added": "2026-12-30T22:10:28.2410372-05:00",
+      "exe": "Red Dough Redemption.exe",
+      "installed": 1846972869,
+      "cover": "games/red-dough-redemption/pictures/cover-ac4e00bd1a.png",
+      "banner": "games/red-dough-redemption/pictures/banner-6a28af8e89.png",
+      "icon": "games/red-dough-redemption/pictures/icon-995ee03cc2.png",
+      "fresh": null,
+      "multi": "Online, up to 4 players. Friends can join from Claybox",
+      "pad": "full",
+      "dev": "Hoxuri",
+      "pub": null,
+      "tags": [
+        "survival",
+        "open-world",
+        "building",
+        "zombies",
+        "clay",
+        "shooter",
+        "co-op",
+        "multiplayer",
+        "exploration",
+        "gore"
+      ],
+      "shots": [
+        "games/red-dough-redemption/pictures/shot-267e1e360b.png",
+        "games/red-dough-redemption/pictures/shot-4d2041ae76.png",
+        "games/red-dough-redemption/pictures/shot-35b5018cd4.png",
+        "games/red-dough-redemption/pictures/shot-afa0ff615c.png",
+        "games/red-dough-redemption/pictures/shot-6698459958.png",
+        "games/red-dough-redemption/pictures/shot-532a185dc1.png",
+        "games/red-dough-redemption/pictures/shot-ed93335d39.png",
+        "games/red-dough-redemption/pictures/shot-cca5d54b80.png",
+        "games/red-dough-redemption/pictures/shot-45ea18ee84.png",
+        "games/red-dough-redemption/pictures/shot-78d0dd0cc7.png",
+        "games/red-dough-redemption/pictures/shot-800be9330a.png",
+        "games/red-dough-redemption/pictures/shot-7d9749b6ea.png"
+      ],
+      "videos": [
+        {
+          "file": {
+            "url": "https://github.com/Hoxuri/claybox-shop/releases/download/videos/red-dough-redemption-84f15de352bd.mp4",
+            "size": 47227041,
+            "sha": "84f15de352bd76c370f7aa76e7b8132b083c8292dc88df042ab0c47bc75ed99a",
+            "key": null
+          },
+          "poster": "games/red-dough-redemption/pictures/still-f7e55d1e24.jpg",
+          "seconds": 90.47
+        }
+      ],
+      "achievements": [],
+      "wares": null,
+      "parts": [
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/red-dough-redemption-1.2/red-dough-redemption-1.2.zip.001",
+          "size": 100663296,
+          "sha": "247a2e40c10968310f1d2bc97898c4fd407adc5520b12c048d025cb30671e37a",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/red-dough-redemption-1.2/red-dough-redemption-1.2.zip.002",
+          "size": 100663296,
+          "sha": "bbde3856a5a6268d04bbb908c97b95d65ee3324ed28c50d4ebc9ea7e6f6c64d3",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/red-dough-redemption-1.2/red-dough-redemption-1.2.zip.003",
+          "size": 100663296,
+          "sha": "dda67939132a5b69fcaf3fdb24ed574db354bcedc8c8d683a7322ae67179657e",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/red-dough-redemption-1.2/red-dough-redemption-1.2.zip.004",
+          "size": 100663296,
+          "sha": "43fec2f08652dd7459f777889a73b7451a940eb1b7b28cf45b25aa89ac98ae98",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/red-dough-redemption-1.2/red-dough-redemption-1.2.zip.005",
+          "size": 100663296,
+          "sha": "963c7bc32fd53645a63a80dec346d37adf52ecaf15dd155bfb259e29b1cb5ae9",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/red-dough-redemption-1.2/red-dough-redemption-1.2.zip.006",
+          "size": 100663296,
+          "sha": "91a9faeec708d40008104597377b6458d9c2e8a7187f5cb10b35124a7a8c8fd8",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/red-dough-redemption-1.2/red-dough-redemption-1.2.zip.007",
+          "size": 100663296,
+          "sha": "7c1887a01078c8b90f96b467f0e0499275901a44d13dec6749e2414c3ef595bd",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/red-dough-redemption-1.2/red-dough-redemption-1.2.zip.008",
+          "size": 100663296,
+          "sha": "6f09f8e57b6f942c95d5d42b033a7a58179410d6d9496f5b0b8bfc1aa61bd9a6",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/red-dough-redemption-1.2/red-dough-redemption-1.2.zip.009",
+          "size": 100663296,
+          "sha": "630d3ae3067cdb328602a5dd04784548daf5f455294a1d494100c7c3cfbb0416",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/red-dough-redemption-1.2/red-dough-redemption-1.2.zip.010",
+          "size": 100663296,
+          "sha": "23b88d42d8d5c005ede7b8dd0b9c30e74af81f7c55121e038765e41ad3ed68fd",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/red-dough-redemption-1.2/red-dough-redemption-1.2.zip.011",
+          "size": 100663296,
+          "sha": "522923519e897f8da7a80171df6975e479979712a1d6de7a5129358f3063beab",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/red-dough-redemption-1.2/red-dough-redemption-1.2.zip.012",
+          "size": 100663296,
+          "sha": "6e7ee54c1e3e0f792a96f8eada4ba79492d444330706b5a62d0aaeefafeb1dcc",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/red-dough-redemption-1.2/red-dough-redemption-1.2.zip.013",
+          "size": 100663296,
+          "sha": "91b73c254e5eb5ac39bbf2e1ee77150f04952525c96f080c434b0e6f94be89c7",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/red-dough-redemption-1.2/red-dough-redemption-1.2.zip.014",
+          "size": 100663296,
+          "sha": "eca1ed7b881a966972d294891a0d4b92992fb856aef4de096d1b6a4f687cfe06",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/red-dough-redemption-1.2/red-dough-redemption-1.2.zip.015",
+          "size": 100663296,
+          "sha": "e9ee6994dd601f162ff3cc2a334edd701db9d112fb3237b7fb7fbcc801a370de",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/red-dough-redemption-1.2/red-dough-redemption-1.2.zip.016",
+          "size": 100663296,
+          "sha": "f9cc642f77d5684cca78e1ff785f466d7449000ed0a6dc36caff383a9c362d3d",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/red-dough-redemption-1.2/red-dough-redemption-1.2.zip.017",
+          "size": 57768080,
+          "sha": "2ac01fa67d191cafa2f96d4689c9a02cb3c9c7cca240041d07eaf47f143ac7b9",
+          "key": null
+        }
+      ],
+      "notes": [
+        {
+          "version": "1.2",
+          "date": "2027-01-01T00:39:48.2572326-05:00",
+          "text": ""
+        },
+        {
+          "version": "1.1",
+          "date": "2026-12-30T22:58:26.9381701-05:00",
+          "text": "-controller fix"
+        },
+        {
+          "version": "1.0",
+          "date": "2026-12-30T22:10:28.2410372-05:00",
+          "text": "First version."
+        }
+      ]
+    },
+    {
       "id": "little-critter-island",
       "title": "Little Critter Island",
       "tagline": "A tiny island of fuzzy dolls who live their own lives. Give them a home, then see what they do with it.",
