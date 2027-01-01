@@ -12402,11 +12402,11 @@
       "title": "Little Critter Island",
       "tagline": "A tiny island of fuzzy dolls who live their own lives. Give them a home, then see what they do with it.",
       "about": "Little Critter Island is a life sim about small flocked dolls on a handmade island. Everything moves in stop motion, a dozen little poses a second, like toys that only come alive when somebody is filming.\r\n\r\nMake your own critters from 18 kinds of animal, down to the fur, the eyes and the clothes. Give them a character and set them loose. They make friends, gossip, fall out, fall in love, have children who take after them, and grow old. You don\u0027t control them. You help, and sometimes you meddle.\r\n\r\nOpen up their houses like dollhouses and decorate every room from 150 pieces of furniture. Plant gardens, lay paths, browse the shops and watch the island change through four seasons, with rain, snow and festivals.\r\n\r\nWhen you want something to do yourself, there are 15 games to play with them, from fishing, baking and treasure hunts to a fashion show and a pancake contest.\r\n\r\nIt uses ray tracing for its light and shadows. If it runs slowly, turn the quality down in Settings.",
-      "version": "1.0",
-      "date": "2026-12-30T23:34:03.7394177-05:00",
+      "version": "1.1",
+      "date": "2027-01-01T16:48:27.7543845-05:00",
       "added": "2026-12-30T23:34:03.7394177-05:00",
       "exe": "Critter.exe",
-      "installed": 1347713902,
+      "installed": 2809185999,
       "cover": "games/little-critter-island/pictures/cover-8e10bbcfeb.png",
       "banner": "games/little-critter-island/pictures/banner-625ab0edfa.png",
       "icon": "games/little-critter-island/pictures/icon-76084ea635.png",
@@ -12444,79 +12444,174 @@
       "wares": null,
       "parts": [
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.0/little-critter-island-1.0.zip.001",
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.001",
           "size": 100663296,
-          "sha": "50e0b973334ffb70deaf458133586cd43f4c1b14b2fa9ce9df04fbde7aee9ba9",
+          "sha": "458b9331bdd7ecb502e82dd730c4cca1e991f1583601638f5270e7433716a795",
           "key": null
         },
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.0/little-critter-island-1.0.zip.002",
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.002",
           "size": 100663296,
-          "sha": "32ce2eaf36dc3bc9fefffc34bce03ce66f53b6cb33811eacc1b00e35fba4a782",
+          "sha": "ac709c86dcbeb45195c0c5eabc48ebd7f9910ffcf195370e92d476188eea671a",
           "key": null
         },
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.0/little-critter-island-1.0.zip.003",
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.003",
           "size": 100663296,
-          "sha": "319b5d477a4510ea9eba741d1c903c1f6a071e1e182e045c17a0aa95d9130fda",
+          "sha": "24567a351acc079e3847b1fcd8e420f757d0731bf915f39653601d13539c88e8",
           "key": null
         },
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.0/little-critter-island-1.0.zip.004",
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.004",
           "size": 100663296,
-          "sha": "18558c98ab386be5fdbabd759db757589f0a3818cb797c3a4be43f38febe81cf",
+          "sha": "9bc50634cfccdca2c3ae034d07c39970544a0979e7acdd5eb2070dd2f32dba7e",
           "key": null
         },
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.0/little-critter-island-1.0.zip.005",
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.005",
           "size": 100663296,
-          "sha": "71e65aeea671695c45c8309160797055609a2159546073a3a3d855ecf5f8831f",
+          "sha": "7d364f9d95511e13713724a7197d57dbb41b06ce8a6af3e8f834385e29ed8742",
           "key": null
         },
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.0/little-critter-island-1.0.zip.006",
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.006",
           "size": 100663296,
-          "sha": "538437472599a98bf1926127cd0b3fad4f4a7efe52d2fd3a246f09023a064eda",
+          "sha": "0742ef1ed9d10aad9e39c69e5fa67b7628f32a2344c25110eeae53f556a92e9b",
           "key": null
         },
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.0/little-critter-island-1.0.zip.007",
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.007",
           "size": 100663296,
-          "sha": "d88f055242d85a132c35fa4df4b7f9d89f737bc3c64bbd9c686e2e7e539c2fba",
+          "sha": "f749e1878730d280f697c88c1e03b9e096126206f404bc6198cc72c75f366869",
           "key": null
         },
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.0/little-critter-island-1.0.zip.008",
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.008",
           "size": 100663296,
-          "sha": "c13cc6488483a291934adb5a97548e6becfed4c7ca0e408b07e5c4f416b88c1e",
+          "sha": "169096fcd4ccda8d14f0d67189598d0c6bc26296d4271c02a474909821a884bc",
           "key": null
         },
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.0/little-critter-island-1.0.zip.009",
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.009",
           "size": 100663296,
-          "sha": "6e06f6e9819ad4bad54bff3abc80f2e722b8904b92eadf88f8e6199b6d6042b1",
+          "sha": "4b97b5dbc95ae68dbbe57bd13bf037b492a748230f003da97870881d4dd8c7ae",
           "key": null
         },
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.0/little-critter-island-1.0.zip.010",
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.010",
           "size": 100663296,
-          "sha": "4aad6a1e6a25bafb3e1a12bb2e53506d4b81e8ea431ac622056e26ba90aa1897",
+          "sha": "37d793533c897062dd3dda7bb845416e4a20971a351fb075037f9d2e0a06d9db",
           "key": null
         },
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.0/little-critter-island-1.0.zip.011",
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.011",
           "size": 100663296,
-          "sha": "bbf06fc00afdea02c40ca9585852b90d33028066a4300fcd9582273aa4c59274",
+          "sha": "0465c32b9cae01da56ce7f642bf01f8e09b27e7e8733b09ea6cd8ee3cc16515d",
           "key": null
         },
         {
-          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.0/little-critter-island-1.0.zip.012",
-          "size": 74014956,
-          "sha": "6724376abfc1957d9373bc84dcebd759f640fa458c23efc551c1b3984ba15c30",
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.012",
+          "size": 100663296,
+          "sha": "aa270339cb1b9997d1a0e3a7213131ba44c6a3f3913f55b834634ff0d04049c1",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.013",
+          "size": 100663296,
+          "sha": "31fd7aa4b2d0ca970f1433400931eb4f495dbae1364ff0f09bb850c9053b3225",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.014",
+          "size": 100663296,
+          "sha": "520bf248775f21f28224932d07555b78834c5e8327381b9eb27df01273c5243f",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.015",
+          "size": 100663296,
+          "sha": "1dfb138638886e0efc9ac009d9c4e6740fbcbb3431a0e3d6dd3ba6140e8c17fb",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.016",
+          "size": 100663296,
+          "sha": "f8aa68844610c621deb019a0e8d60f39ff5339aa91abde3c2fab7a53659a5fdf",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.017",
+          "size": 100663296,
+          "sha": "4501b3425d94befd410dc45b429c8127f196f255d2228ada3d4e7bb1e206f8a9",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.018",
+          "size": 100663296,
+          "sha": "be1daf2a21f7b7a98c54b566d43adedb2e683db7f2c456c9ab589fc75250db36",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.019",
+          "size": 100663296,
+          "sha": "d6ea48380021e9d1cc28fde2e197ea60ada3fab85cc91cb892a80400434a900f",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.020",
+          "size": 100663296,
+          "sha": "7f623f12e482d988080647752f607cfaba623b43e1ae3bad5fed669029d14b69",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.021",
+          "size": 100663296,
+          "sha": "57ccf7979d0390f7759e2ba05d2b41a34a018df20e21979652a0ade5611c88b9",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.022",
+          "size": 100663296,
+          "sha": "b14052b6d228b2706d8a053ba20916feea4bf45be8feb5ac61ec677ec44eb785",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.023",
+          "size": 100663296,
+          "sha": "3df0d99c461190a38f90d218375c173fad5b33cdd7578950faea77c9df44ae5b",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.024",
+          "size": 100663296,
+          "sha": "d9debc033ba4dd89009703f8eb795de68b9f17ccfc399aea29a414e2fedbd5d4",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.025",
+          "size": 100663296,
+          "sha": "ad211fbd4ba649bf7f1b540ae1cc50cfddbc81b881ce1ee89d12f8a4c565dc47",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.026",
+          "size": 100663296,
+          "sha": "1a9660f8d28feb5ba79a42111a94ef330be424fda08c1386afcb3c379fdd18b6",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Hoxuri/claybox-shop/releases/download/little-critter-island-1.1/little-critter-island-1.1.zip.027",
+          "size": 8204515,
+          "sha": "4fa15706c7033e111d3ea29d9905138caec54506720ea08d98ab4936767b570e",
           "key": null
         }
       ],
       "notes": [
+        {
+          "version": "1.1",
+          "date": "2027-01-01T16:48:27.7543845-05:00",
+          "text": "- The island is full of life: many more trees, flowers and things to play with. Swings, wells, bells, music boxes and ponds answer to a click.\n- 36 kinds of animals and 56 coat patterns, from tabby to patchwork. A new pattern now replaces the old one.\n- More than 30 of everything in the creator, the wardrobe and the paint book, and clothes that really fit. Yes, frogs can wear hats.\n- Residents eat with spoons and drink from their cups, and use much more in their houses.\n- Every house is bigger and furnished like a proper dollhouse.\n- Shops have a basket: pay when you are done.\n- Move furniture and garden things forwards, backwards, left and right, with the mouse or the arrow keys. Undo if you change your mind.\n- Pip the post mouse shows you around, step by step.\n- Islands from 1.0 can go on. Their houses are tidied up when you open them. Shops are furnished afresh, so things you placed in a shop yourself are gone.\n- Ray tracing is now off at first, because it could crash the game while starting. You can switch it on in Settings, as an experiment."
+        },
         {
           "version": "1.0",
           "date": "2026-12-30T23:34:03.7394177-05:00",
