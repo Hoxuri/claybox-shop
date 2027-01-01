@@ -10474,14 +10474,14 @@
       "id": "slophouse-games-collection",
       "title": "Slophouse Games Collection",
       "tagline": "SLOP! SLOP! SLOP! SLOP! SLOP! 100 SLOP!",
-      "about": "",
+      "about": "100 games. 0 refunds. 1 spoon.\n\nWelcome to the Slophouse. It is a house. It is full of slop. Every bowl on the floor is a whole game, and every time you finish one, the slop in the house gets deeper. This is good for you. Do not ask the man who has been here since Monday.\n\nOn the menu today:\n• Mow Grandpa. Do not hit the mole.\n• Arm wrestle an octopus. He has eight of them.\n• Debate a goose. The goose is winning.\n• Be a horse\u0027s dentist. The horse wants to know your credit score.\n• Drift Grandma to a funeral at 127 mph, with one tooth.\n• Get a job as three raccoons in one coat.\n• Jump rope. The rope is a snake. His name is Kevin.\n• Say sorry to the internet with a ukulele.\n• 92 more. We could not stop.\n\nCan\u0027t decide? Pull the Slop Machine. It picks a game and you do not get a say.\n\nAlso included: hats, a potato called Derek, 149 achievements, a toaster that is somebody\u0027s wife.\n\nOne player. Two if you count Derek.\n\nWARNING: sudden loud noises, flashing colors, screen shake and tax law. Turn your volume down first. We mean it. The trailer does this too.",
       "version": "1.2",
       "date": "2026-12-28T05:19:10.6496384-05:00",
       "added": "2026-12-27T13:09:03.3658959-05:00",
       "exe": "SlophouseGamesCollection.exe",
       "installed": 116769504,
-      "cover": null,
-      "banner": null,
+      "cover": "games/slophouse-games-collection/pictures/cover-66959a7a62.png",
+      "banner": "games/slophouse-games-collection/pictures/banner-d2e64db1b4.png",
       "icon": "games/slophouse-games-collection/pictures/icon-442132d9ec.png",
       "fresh": null,
       "multi": "",
@@ -10496,8 +10496,32 @@
         "parody",
         "arcade"
       ],
-      "shots": [],
-      "videos": [],
+      "shots": [
+        "games/slophouse-games-collection/pictures/shot-417e8cb089.png",
+        "games/slophouse-games-collection/pictures/shot-d70166390a.png",
+        "games/slophouse-games-collection/pictures/shot-d52ce52476.png",
+        "games/slophouse-games-collection/pictures/shot-c101c846bd.png",
+        "games/slophouse-games-collection/pictures/shot-4b6b966719.png",
+        "games/slophouse-games-collection/pictures/shot-abb925a0f5.png",
+        "games/slophouse-games-collection/pictures/shot-b3c969a20a.png",
+        "games/slophouse-games-collection/pictures/shot-babf05ecf0.png",
+        "games/slophouse-games-collection/pictures/shot-4e9dfabdc5.png",
+        "games/slophouse-games-collection/pictures/shot-4e301d4d1f.png",
+        "games/slophouse-games-collection/pictures/shot-1bba474ea6.png",
+        "games/slophouse-games-collection/pictures/shot-1466176e36.png"
+      ],
+      "videos": [
+        {
+          "file": {
+            "url": "https://github.com/Hoxuri/claybox-shop/releases/download/videos/slophouse-games-collection-99f116b9cdc5.mp4",
+            "size": 24559460,
+            "sha": "99f116b9cdc558f9d5f3578d1fca8e02301bfc726a8789b5ff811c3024d369df",
+            "key": null
+          },
+          "poster": "games/slophouse-games-collection/pictures/still-67ba02d8e1.jpg",
+          "seconds": 80.2
+        }
+      ],
       "achievements": [
         {
           "id": "hair",
