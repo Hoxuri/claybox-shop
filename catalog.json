@@ -12463,7 +12463,18 @@
         "games/little-critter-island/pictures/shot-abb77300a1.png",
         "games/little-critter-island/pictures/shot-b4ed218ca2.png"
       ],
-      "videos": [],
+      "videos": [
+        {
+          "file": {
+            "url": "https://github.com/Hoxuri/claybox-shop/releases/download/videos/little-critter-island-5d014b9ca0ff.mp4",
+            "size": 25694749,
+            "sha": "5d014b9ca0ffe65e40dd8391656ec06057652e6f370354d6b3fe4a2e1956cc77",
+            "key": null
+          },
+          "poster": "games/little-critter-island/pictures/still-84cf453847.jpg",
+          "seconds": 62.669999999999995
+        }
+      ],
       "achievements": [],
       "wares": null,
       "parts": [
