@@ -12,4 +12,5 @@ Games by Hoxuri.
 - **Klayshi**: A huge clay world that does not care about you. Go and make something of yourself anyway.
 - **Slophouse Games Collection**: SLOP! SLOP! SLOP! SLOP! SLOP! 100 SLOP!
 - **CL Studio**: A full music studio made of clay. Tap out a beat, write a tune, mix it by hand and export a finished song.
+- **Red Dough Redemption**: Start with nothing. Build the Wild West out of clay. Then survive the night.
 - **Little Critter Island**: A tiny island of fuzzy dolls who live their own lives. Give them a home, then see what they do with it.
